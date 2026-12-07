@@ -3,7 +3,7 @@ import {
   DISPOSABLE_EMAIL_DOMAINS,
   MX_SKIP_DOMAINS,
   PUBLIC_EMAIL_PROVIDERS,
-} from "./disposable-domains";
+} from "./disposable-domains.js";
 
 const MX_TIMEOUT_MS = 2500;
 const DEFINITIVE_DNS_CODES = new Set(["ENOTFOUND", "ENODATA"]);

@@ -1,2 +1,2 @@
-export * from "./permissions";
-export * from "./tenant-scope";
+export * from "./permissions.js";
+export * from "./tenant-scope.js";
