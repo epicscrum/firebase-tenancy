@@ -17,7 +17,8 @@
       "types": "./dist/types/server.d.ts",
       "import": "./dist/esm/server.js",
       "require": "./dist/cjs/server.js"
-    }
+    },
+    "./package.json": "./package.json"
   },
   "files": [
     "dist",
@@ -39,7 +40,8 @@
     "smoke": "node -e \"import('./dist/esm/index.js')\""
   },
   "publishConfig": {
-    "access": "public"
+    "access": "public",
+    "provenance": true
   },
   "repository": {
     "type": "git",
