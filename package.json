@@ -48,5 +48,5 @@
     "url": "git+https://github.com/epicscrum/firebase-tenancy.git"
   },
   "author": "Colin Cullis",
-  "license": "UNLICENSED"
+  "license": "MIT"
 }
